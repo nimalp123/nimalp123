@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T07:14:32.024Z",
+  "generatedAt": "2026-11-22T18:15:37.622Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -9,19 +9,19 @@
   },
   "coverage": {
     "from": "2026-05-11",
-    "through": "2026-11-21"
+    "through": "2026-11-22"
   },
   "pricingGap": {
     "modelCount": 5,
     "totalTokens": 331306029
   },
   "totals": {
-    "inputTokens": 197857751,
-    "outputTokens": 28496040,
+    "inputTokens": 197953875,
+    "outputTokens": 28507559,
     "cacheCreationTokens": 468100458,
-    "cacheReadTokens": 33285055482,
-    "totalTokens": 33983913803,
-    "totalCost": 11536.831487999021
+    "cacheReadTokens": 33288758522,
+    "totalTokens": 33987724486,
+    "totalCost": 11537.509229999021
   },
   "agents": [
     {
@@ -52,12 +52,12 @@
     },
     {
       "id": "codex",
-      "inputTokens": 17094179,
-      "outputTokens": 2471488,
+      "inputTokens": 17190303,
+      "outputTokens": 2483007,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 802535808,
-      "totalTokens": 822101475,
-      "totalCost": 144.3388684,
+      "cacheReadTokens": 806238848,
+      "totalTokens": 825912158,
+      "totalCost": 145.0166104,
       "models": [
         "gpt-6-astra",
         "gpt-6-sol",
@@ -2813,6 +2813,29 @@
           "totalCost": 10.608744399999999,
           "models": [
             "gpt-6.1-sol",
+            "gpt-6.2-sol"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "inputTokens": 96124,
+      "outputTokens": 11519,
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 3703040,
+      "totalTokens": 3810683,
+      "totalCost": 0.677742,
+      "agents": [
+        {
+          "id": "codex",
+          "inputTokens": 96124,
+          "outputTokens": 11519,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3703040,
+          "totalTokens": 3810683,
+          "totalCost": 0.677742,
+          "models": [
             "gpt-6.2-sol"
           ]
         }
