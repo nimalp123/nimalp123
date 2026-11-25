@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T18:15:37.622Z",
+  "generatedAt": "2026-11-25T00:33:38.229Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -21,7 +21,7 @@
     "cacheCreationTokens": 468100458,
     "cacheReadTokens": 33288758522,
     "totalTokens": 33987724486,
-    "totalCost": 11537.509229999021
+    "totalCost": 11259.836441721622
   },
   "agents": [
     {
@@ -84,7 +84,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 208241920,
       "totalTokens": 225886130,
-      "totalCost": 456.37432,
+      "totalCost": 178.6946132,
       "models": [
         "gpt-5.5",
         "gpt-5.6-sol",
@@ -112,7 +112,7 @@
       "cacheCreationTokens": 421698,
       "cacheReadTokens": 4955442989,
       "totalTokens": 5132621424,
-      "totalCost": 2662.053354028999,
+      "totalCost": 2662.060272551599,
       "models": [
         "MiniMax-M3",
         "big-pickle",
@@ -169,7 +169,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 23236096,
       "totalTokens": 25537441,
-      "totalCost": 73.71374399999999,
+      "totalCost": 24.571248000000004,
       "agents": [
         {
           "id": "hermes",
@@ -178,7 +178,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 23236096,
           "totalTokens": 25537441,
-          "totalCost": 73.71374399999999,
+          "totalCost": 24.571248000000004,
           "models": [
             "gpt-5.5"
           ]
@@ -192,7 +192,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 36831744,
       "totalTokens": 39369046,
-      "totalCost": 98.983146,
+      "totalCost": 32.994382,
       "agents": [
         {
           "id": "hermes",
@@ -201,7 +201,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 36831744,
           "totalTokens": 39369046,
-          "totalCost": 98.983146,
+          "totalCost": 32.994382,
           "models": [
             "gpt-5.5"
           ]
@@ -215,7 +215,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 318974,
       "totalTokens": 430511,
-      "totalCost": 0.19237666679999998,
+      "totalCost": 0.19621867829999998,
       "agents": [
         {
           "id": "antigravity",
@@ -237,7 +237,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 91567,
           "totalTokens": 129310,
-          "totalCost": 0.0090876168,
+          "totalCost": 0.012929628300000003,
           "models": [
             "mimo-v2.5-free",
             "minimax-m3"
@@ -252,7 +252,7 @@
       "cacheCreationTokens": 22598,
       "cacheReadTokens": 46066,
       "totalTokens": 198554,
-      "totalCost": 0.3119573172,
+      "totalCost": 0.31503382830000004,
       "agents": [
         {
           "id": "kimi",
@@ -273,7 +273,7 @@
           "cacheCreationTokens": 22598,
           "cacheReadTokens": 3058,
           "totalTokens": 113702,
-          "totalCost": 0.2019757372,
+          "totalCost": 0.20505224830000002,
           "models": [
             "deepseek-v4-pro",
             "glm-5.1",
@@ -292,7 +292,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 18432,
       "totalTokens": 37455,
-      "totalCost": 0.31591800000000003,
+      "totalCost": 0.10530600000000001,
       "agents": [
         {
           "id": "hermes",
@@ -301,7 +301,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 18432,
           "totalTokens": 37455,
-          "totalCost": 0.31591800000000003,
+          "totalCost": 0.10530600000000001,
           "models": [
             "gpt-5.5"
           ]
@@ -315,7 +315,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 19515904,
       "totalTokens": 20657388,
-      "totalCost": 50.357016,
+      "totalCost": 16.785671999999998,
       "agents": [
         {
           "id": "hermes",
@@ -324,7 +324,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 19515904,
           "totalTokens": 20657388,
-          "totalCost": 50.357016,
+          "totalCost": 16.785671999999998,
           "models": [
             "gpt-5.5"
           ]
@@ -338,7 +338,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 46801508,
       "totalTokens": 49051171,
-      "totalCost": 55.1942429736,
+      "totalCost": 21.9852749736,
       "agents": [
         {
           "id": "antigravity",
@@ -360,7 +360,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 20891648,
           "totalTokens": 21945810,
-          "totalCost": 49.813452,
+          "totalCost": 16.604484,
           "models": [
             "gpt-5.5"
           ]
@@ -400,7 +400,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 11416064,
       "totalTokens": 12571692,
-      "totalCost": 36.041316,
+      "totalCost": 12.013772,
       "agents": [
         {
           "id": "hermes",
@@ -409,7 +409,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 11416064,
           "totalTokens": 12571692,
-          "totalCost": 36.041316,
+          "totalCost": 12.013772,
           "models": [
             "gpt-5.5"
           ]
@@ -471,7 +471,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 8285696,
       "totalTokens": 9235653,
-      "totalCost": 31.384374,
+      "totalCost": 10.461458,
       "agents": [
         {
           "id": "hermes",
@@ -480,7 +480,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 8285696,
           "totalTokens": 9235653,
-          "totalCost": 31.384374,
+          "totalCost": 10.461458,
           "models": [
             "gpt-5.5"
           ]
@@ -494,7 +494,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 26624,
       "totalTokens": 35951,
-      "totalCost": 0.264741,
+      "totalCost": 0.08824699999999999,
       "agents": [
         {
           "id": "hermes",
@@ -503,7 +503,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 26624,
           "totalTokens": 35951,
-          "totalCost": 0.264741,
+          "totalCost": 0.08824699999999999,
           "models": [
             "gpt-5.5"
           ]
@@ -517,7 +517,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 27648,
       "totalTokens": 40283,
-      "totalCost": 0.334572,
+      "totalCost": 0.11152400000000001,
       "agents": [
         {
           "id": "hermes",
@@ -526,7 +526,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 27648,
           "totalTokens": 40283,
-          "totalCost": 0.334572,
+          "totalCost": 0.11152400000000001,
           "models": [
             "gpt-5.5"
           ]
@@ -540,7 +540,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 10240,
       "totalTokens": 20139,
-      "totalCost": 0.21762000000000004,
+      "totalCost": 0.07254000000000001,
       "agents": [
         {
           "id": "hermes",
@@ -549,7 +549,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 10240,
           "totalTokens": 20139,
-          "totalCost": 0.21762000000000004,
+          "totalCost": 0.07254000000000001,
           "models": [
             "gpt-5.5"
           ]
@@ -563,7 +563,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 6144,
       "totalTokens": 127543,
-      "totalCost": 0.09920100000000001,
+      "totalCost": 0.033067,
       "agents": [
         {
           "id": "hermes",
@@ -572,7 +572,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 6144,
           "totalTokens": 10118,
-          "totalCost": 0.09920100000000001,
+          "totalCost": 0.033067,
           "models": [
             "gpt-5.5"
           ]
@@ -598,7 +598,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 63120,
       "totalTokens": 123305,
-      "totalCost": 0.1358295864,
+      "totalCost": 0.050673586400000005,
       "agents": [
         {
           "id": "hermes",
@@ -607,7 +607,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 4096,
           "totalTokens": 10122,
-          "totalCost": 0.12773400000000001,
+          "totalCost": 0.042578000000000005,
           "models": [
             "gpt-5.5"
           ]
@@ -635,7 +635,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 6144,
       "totalTokens": 10105,
-      "totalCost": 0.09773100000000001,
+      "totalCost": 0.032577,
       "agents": [
         {
           "id": "hermes",
@@ -644,7 +644,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 6144,
           "totalTokens": 10105,
-          "totalCost": 0.09773100000000001,
+          "totalCost": 0.032577,
           "models": [
             "gpt-5.5"
           ]
@@ -658,7 +658,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 9216,
       "totalTokens": 15950,
-      "totalCost": 0.156984,
+      "totalCost": 0.052328,
       "agents": [
         {
           "id": "hermes",
@@ -667,7 +667,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 9216,
           "totalTokens": 15950,
-          "totalCost": 0.156984,
+          "totalCost": 0.052328,
           "models": [
             "gpt-5.5"
           ]
@@ -681,7 +681,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 11264,
       "totalTokens": 15901,
-      "totalCost": 0.126426,
+      "totalCost": 0.042142,
       "agents": [
         {
           "id": "hermes",
@@ -690,7 +690,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 11264,
           "totalTokens": 15901,
-          "totalCost": 0.126426,
+          "totalCost": 0.042142,
           "models": [
             "gpt-5.5"
           ]
@@ -704,7 +704,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 6144,
       "totalTokens": 10138,
-      "totalCost": 0.102351,
+      "totalCost": 0.034117,
       "agents": [
         {
           "id": "hermes",
@@ -713,7 +713,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 6144,
           "totalTokens": 10138,
-          "totalCost": 0.102351,
+          "totalCost": 0.034117,
           "models": [
             "gpt-5.5"
           ]
@@ -727,7 +727,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 6144,
       "totalTokens": 10135,
-      "totalCost": 0.100356,
+      "totalCost": 0.033452,
       "agents": [
         {
           "id": "hermes",
@@ -736,7 +736,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 6144,
           "totalTokens": 10135,
-          "totalCost": 0.100356,
+          "totalCost": 0.033452,
           "models": [
             "gpt-5.5"
           ]
@@ -750,7 +750,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 6144,
       "totalTokens": 10243,
-      "totalCost": 0.10872600000000002,
+      "totalCost": 0.036241999999999996,
       "agents": [
         {
           "id": "hermes",
@@ -759,7 +759,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 6144,
           "totalTokens": 10243,
-          "totalCost": 0.10872600000000002,
+          "totalCost": 0.036241999999999996,
           "models": [
             "gpt-5.5"
           ]
@@ -773,7 +773,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 6144,
       "totalTokens": 10072,
-      "totalCost": 0.094461,
+      "totalCost": 0.031487,
       "agents": [
         {
           "id": "hermes",
@@ -782,7 +782,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 6144,
           "totalTokens": 10072,
-          "totalCost": 0.094461,
+          "totalCost": 0.031487,
           "models": [
             "gpt-5.5"
           ]
@@ -796,7 +796,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 8192,
       "totalTokens": 10078,
-      "totalCost": 0.068853,
+      "totalCost": 0.022951,
       "agents": [
         {
           "id": "hermes",
@@ -805,7 +805,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 8192,
           "totalTokens": 10078,
-          "totalCost": 0.068853,
+          "totalCost": 0.022951,
           "models": [
             "gpt-5.5"
           ]
@@ -819,7 +819,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 8192,
       "totalTokens": 15918,
-      "totalCost": 0.16852799999999998,
+      "totalCost": 0.056176000000000004,
       "agents": [
         {
           "id": "hermes",
@@ -828,7 +828,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 8192,
           "totalTokens": 15918,
-          "totalCost": 0.16852799999999998,
+          "totalCost": 0.056176000000000004,
           "models": [
             "gpt-5.5"
           ]
@@ -842,7 +842,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 6144,
       "totalTokens": 10125,
-      "totalCost": 0.099681,
+      "totalCost": 0.033227,
       "agents": [
         {
           "id": "hermes",
@@ -851,7 +851,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 6144,
           "totalTokens": 10125,
-          "totalCost": 0.099681,
+          "totalCost": 0.033227,
           "models": [
             "gpt-5.5"
           ]
@@ -865,7 +865,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 4096,
       "totalTokens": 10058,
-      "totalCost": 0.12174900000000001,
+      "totalCost": 0.040583,
       "agents": [
         {
           "id": "hermes",
@@ -874,7 +874,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 4096,
           "totalTokens": 10058,
-          "totalCost": 0.12174900000000001,
+          "totalCost": 0.040583,
           "models": [
             "gpt-5.5"
           ]
@@ -888,7 +888,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 7168,
       "totalTokens": 10059,
-      "totalCost": 0.080967,
+      "totalCost": 0.026989000000000003,
       "agents": [
         {
           "id": "hermes",
@@ -897,7 +897,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7168,
           "totalTokens": 10059,
-          "totalCost": 0.080967,
+          "totalCost": 0.026989000000000003,
           "models": [
             "gpt-5.5"
           ]
@@ -911,7 +911,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 7168,
       "totalTokens": 10126,
-      "totalCost": 0.08647200000000001,
+      "totalCost": 0.028824000000000002,
       "agents": [
         {
           "id": "hermes",
@@ -920,7 +920,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7168,
           "totalTokens": 10126,
-          "totalCost": 0.08647200000000001,
+          "totalCost": 0.028824000000000002,
           "models": [
             "gpt-5.5"
           ]
@@ -934,7 +934,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 7168,
       "totalTokens": 10146,
-      "totalCost": 0.086997,
+      "totalCost": 0.028999,
       "agents": [
         {
           "id": "hermes",
@@ -943,7 +943,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7168,
           "totalTokens": 10146,
-          "totalCost": 0.086997,
+          "totalCost": 0.028999,
           "models": [
             "gpt-5.5"
           ]
@@ -957,7 +957,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 7168,
       "totalTokens": 10176,
-      "totalCost": 0.091272,
+      "totalCost": 0.030424000000000003,
       "agents": [
         {
           "id": "hermes",
@@ -966,7 +966,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7168,
           "totalTokens": 10176,
-          "totalCost": 0.091272,
+          "totalCost": 0.030424000000000003,
           "models": [
             "gpt-5.5"
           ]
@@ -980,7 +980,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 611328,
       "totalTokens": 731797,
-      "totalCost": 1.547163,
+      "totalCost": 1.484775,
       "agents": [
         {
           "id": "hermes",
@@ -989,7 +989,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7168,
           "totalTokens": 10215,
-          "totalCost": 0.09358200000000001,
+          "totalCost": 0.031194000000000003,
           "models": [
             "gpt-5.5"
           ]
@@ -1015,7 +1015,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 9565440,
       "totalTokens": 10100063,
-      "totalCost": 9.447065400000005,
+      "totalCost": 9.389637400000005,
       "agents": [
         {
           "id": "hermes",
@@ -1024,7 +1024,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7168,
           "totalTokens": 10129,
-          "totalCost": 0.08614200000000001,
+          "totalCost": 0.028714,
           "models": [
             "gpt-5.5"
           ]
@@ -1050,7 +1050,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 24433664,
       "totalTokens": 25144136,
-      "totalCost": 18.009313199999998,
+      "totalCost": 17.947015199999996,
       "agents": [
         {
           "id": "hermes",
@@ -1059,7 +1059,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7168,
           "totalTokens": 10186,
-          "totalCost": 0.093447,
+          "totalCost": 0.031149,
           "models": [
             "gpt-5.5"
           ]
@@ -1085,7 +1085,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 7168,
       "totalTokens": 10206,
-      "totalCost": 0.094122,
+      "totalCost": 0.031374,
       "agents": [
         {
           "id": "hermes",
@@ -1094,7 +1094,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7168,
           "totalTokens": 10206,
-          "totalCost": 0.094122,
+          "totalCost": 0.031374,
           "models": [
             "gpt-5.5"
           ]
@@ -1108,7 +1108,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 7168,
       "totalTokens": 10175,
-      "totalCost": 0.091032,
+      "totalCost": 0.030344000000000003,
       "agents": [
         {
           "id": "hermes",
@@ -1117,7 +1117,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7168,
           "totalTokens": 10175,
-          "totalCost": 0.091032,
+          "totalCost": 0.030344000000000003,
           "models": [
             "gpt-5.5"
           ]
@@ -1131,7 +1131,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 7168,
       "totalTokens": 10155,
-      "totalCost": 0.089532,
+      "totalCost": 0.029844,
       "agents": [
         {
           "id": "hermes",
@@ -1140,7 +1140,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 7168,
           "totalTokens": 10155,
-          "totalCost": 0.089532,
+          "totalCost": 0.029844,
           "models": [
             "gpt-5.5"
           ]
@@ -1154,7 +1154,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 8192,
       "totalTokens": 10098,
-      "totalCost": 0.07657800000000001,
+      "totalCost": 0.025526,
       "agents": [
         {
           "id": "hermes",
@@ -1163,7 +1163,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 8192,
           "totalTokens": 10098,
-          "totalCost": 0.07657800000000001,
+          "totalCost": 0.025526,
           "models": [
             "gpt-5.5"
           ]
@@ -1177,7 +1177,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 15691776,
       "totalTokens": 16096922,
-      "totalCost": 11.6921139,
+      "totalCost": 11.5947299,
       "agents": [
         {
           "id": "hermes",
@@ -1186,7 +1186,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 8704,
           "totalTokens": 15527,
-          "totalCost": 0.146076,
+          "totalCost": 0.048692000000000006,
           "models": [
             "gpt-5.5"
           ]
@@ -1212,7 +1212,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 14197376,
       "totalTokens": 15112590,
-      "totalCost": 38.00195480000001,
+      "totalCost": 12.7890748,
       "agents": [
         {
           "id": "grok",
@@ -1233,7 +1233,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 14005760,
           "totalTokens": 14867367,
-          "totalCost": 37.819320000000005,
+          "totalCost": 12.60644,
           "models": [
             "gpt-5.5"
           ]
@@ -1247,7 +1247,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 21238784,
       "totalTokens": 22697131,
-      "totalCost": 58.766031000000005,
+      "totalCost": 19.588677,
       "agents": [
         {
           "id": "hermes",
@@ -1256,7 +1256,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 21238784,
           "totalTokens": 22697131,
-          "totalCost": 58.766031000000005,
+          "totalCost": 19.588677,
           "models": [
             "gpt-5.5"
           ]
@@ -1976,7 +1976,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 14804608,
       "totalTokens": 16222092,
-      "totalCost": 3.4021128,
+      "totalCost": 13.6084512,
       "agents": [
         {
           "id": "hermes",
@@ -1985,7 +1985,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 14804608,
           "totalTokens": 16222092,
-          "totalCost": 3.4021128,
+          "totalCost": 13.6084512,
           "models": [
             "gpt-5.6-sol"
           ]
@@ -1999,7 +1999,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 0,
       "totalTokens": 13639,
-      "totalCost": 0.014330999999999998,
+      "totalCost": 0.05732399999999999,
       "agents": [
         {
           "id": "hermes",
@@ -2008,7 +2008,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
           "totalTokens": 13639,
-          "totalCost": 0.014330999999999998,
+          "totalCost": 0.05732399999999999,
           "models": [
             "gpt-5.6-sol"
           ]
@@ -2022,7 +2022,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 2859648,
       "totalTokens": 3521126,
-      "totalCost": 1.0701988,
+      "totalCost": 4.2807952,
       "agents": [
         {
           "id": "hermes",
@@ -2031,7 +2031,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 2859648,
           "totalTokens": 3521126,
-          "totalCost": 1.0701988,
+          "totalCost": 4.2807952,
           "models": [
             "gpt-5.6-sol"
           ]
@@ -2045,7 +2045,7 @@
       "cacheCreationTokens": 19865766,
       "cacheReadTokens": 879970372,
       "totalTokens": 903014646,
-      "totalCost": 313.95204799999954,
+      "totalCost": 316.5459133999995,
       "agents": [
         {
           "id": "claude",
@@ -2078,7 +2078,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 8205184,
           "totalTokens": 9796807,
-          "totalCost": 2.5938654,
+          "totalCost": 5.1877308,
           "models": [
             "gpt-6-sol"
           ]
