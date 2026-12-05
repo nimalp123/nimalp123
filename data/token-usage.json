@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:35:26.869Z",
+  "generatedAt": "2026-12-05T03:23:33.926Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -9,19 +9,19 @@
   },
   "coverage": {
     "from": "2026-05-11",
-    "through": "2026-12-01"
+    "through": "2026-12-04"
   },
   "pricingGap": {
     "modelCount": 5,
     "totalTokens": 331306029
   },
   "totals": {
-    "inputTokens": 181008774,
-    "outputTokens": 26070061,
+    "inputTokens": 181048895,
+    "outputTokens": 26071882,
     "cacheCreationTokens": 468100458,
-    "cacheReadTokens": 32496070906,
-    "totalTokens": 33175654271,
-    "totalCost": 11330.348159841618
+    "cacheReadTokens": 32496604282,
+    "totalTokens": 33176229589,
+    "totalCost": 11330.499949441619
   },
   "agents": [
     {
@@ -52,12 +52,12 @@
     },
     {
       "id": "codex",
-      "inputTokens": 245202,
-      "outputTokens": 45509,
+      "inputTokens": 285323,
+      "outputTokens": 47330,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 13551232,
-      "totalTokens": 13841943,
-      "totalCost": 2.3006171999999996,
+      "cacheReadTokens": 14084608,
+      "totalTokens": 14417261,
+      "totalCost": 2.4524067999999994,
       "models": [
         "gpt-6.2-sol"
       ]
@@ -2513,6 +2513,29 @@
           "cacheReadTokens": 13551232,
           "totalTokens": 13841943,
           "totalCost": 2.3006171999999996,
+          "models": [
+            "gpt-6.2-sol"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "inputTokens": 40121,
+      "outputTokens": 1821,
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 533376,
+      "totalTokens": 575318,
+      "totalCost": 0.1517896,
+      "agents": [
+        {
+          "id": "codex",
+          "inputTokens": 40121,
+          "outputTokens": 1821,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 533376,
+          "totalTokens": 575318,
+          "totalCost": 0.1517896,
           "models": [
             "gpt-6.2-sol"
           ]
