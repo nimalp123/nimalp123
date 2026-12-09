@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T03:37:59.187Z",
+  "generatedAt": "2026-12-09T10:41:04.366Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -9,19 +9,19 @@
   },
   "coverage": {
     "from": "2026-05-11",
-    "through": "2026-12-08"
+    "through": "2026-12-09"
   },
   "pricingGap": {
     "modelCount": 5,
     "totalTokens": 331306029
   },
   "totals": {
-    "inputTokens": 217848119,
-    "outputTokens": 33595001,
+    "inputTokens": 218018894,
+    "outputTokens": 33612270,
     "cacheCreationTokens": 468206131,
-    "cacheReadTokens": 34122298490,
-    "totalTokens": 34846351813,
-    "totalCost": 11688.45577284162
+    "cacheReadTokens": 34133803002,
+    "totalTokens": 34858044369,
+    "totalCost": 11690.12046404162
   },
   "agents": [
     {
@@ -52,12 +52,12 @@
     },
     {
       "id": "codex",
-      "inputTokens": 37084545,
-      "outputTokens": 7570415,
+      "inputTokens": 37255320,
+      "outputTokens": 7587684,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 1639778816,
-      "totalTokens": 1684433776,
-      "totalCost": 354.2909956,
+      "cacheReadTokens": 1651283328,
+      "totalTokens": 1696126332,
+      "totalCost": 355.95568679999997,
       "models": [
         "gpt-6.1-sol",
         "gpt-6.2-astra",
@@ -2797,6 +2797,29 @@
           "totalCost": 104.9420096,
           "models": [
             "gpt-6.2-astra",
+            "gpt-6.2-sol"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "inputTokens": 170775,
+      "outputTokens": 17269,
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 11504512,
+      "totalTokens": 11692556,
+      "totalCost": 1.6646912,
+      "agents": [
+        {
+          "id": "codex",
+          "inputTokens": 170775,
+          "outputTokens": 17269,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 11504512,
+          "totalTokens": 11692556,
+          "totalCost": 1.6646912,
+          "models": [
             "gpt-6.2-sol"
           ]
         }
