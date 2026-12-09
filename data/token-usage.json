@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T01:37:34.496Z",
+  "generatedAt": "2026-12-09T02:37:46.567Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -16,12 +16,12 @@
     "totalTokens": 331306029
   },
   "totals": {
-    "inputTokens": 216668415,
-    "outputTokens": 33501339,
+    "inputTokens": 217772042,
+    "outputTokens": 33554242,
     "cacheCreationTokens": 468206131,
-    "cacheReadTokens": 34070088826,
-    "totalTokens": 34792868783,
-    "totalCost": 11674.667615841621
+    "cacheReadTokens": 34098028410,
+    "totalTokens": 34821964897,
+    "totalCost": 11680.197858241621
   },
   "agents": [
     {
@@ -52,12 +52,12 @@
     },
     {
       "id": "codex",
-      "inputTokens": 35904841,
-      "outputTokens": 7476753,
+      "inputTokens": 37008468,
+      "outputTokens": 7529656,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 1587569152,
-      "totalTokens": 1630950746,
-      "totalCost": 345.77400119999993,
+      "cacheReadTokens": 1615508736,
+      "totalTokens": 1660046860,
+      "totalCost": 351.30424359999995,
       "models": [
         "gpt-6.1-sol",
         "gpt-6.2-astra",
@@ -2768,12 +2768,12 @@
     },
     {
       "date": "2026-12-08",
-      "inputTokens": 3310394,
-      "outputTokens": 573943,
+      "inputTokens": 4414021,
+      "outputTokens": 626846,
       "cacheCreationTokens": 105673,
-      "cacheReadTokens": 436252672,
-      "totalTokens": 440242682,
-      "totalCost": 97.2710872,
+      "cacheReadTokens": 464192256,
+      "totalTokens": 469338796,
+      "totalCost": 102.80132960000002,
       "agents": [
         {
           "id": "claude",
@@ -2789,12 +2789,12 @@
         },
         {
           "id": "codex",
-          "inputTokens": 3310392,
-          "outputTokens": 573909,
+          "inputTokens": 4414019,
+          "outputTokens": 626812,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 436252672,
-          "totalTokens": 440136973,
-          "totalCost": 96.42501519999999,
+          "cacheReadTokens": 464192256,
+          "totalTokens": 469233087,
+          "totalCost": 101.95525760000001,
           "models": [
             "gpt-6.2-astra",
             "gpt-6.2-sol"
