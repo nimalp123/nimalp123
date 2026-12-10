@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T21:45:34.841Z",
+  "generatedAt": "2026-12-10T22:45:43.329Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -16,12 +16,12 @@
     "totalTokens": 331306029
   },
   "totals": {
-    "inputTokens": 224186456,
-    "outputTokens": 34557807,
+    "inputTokens": 224272980,
+    "outputTokens": 34586158,
     "cacheCreationTokens": 468206131,
-    "cacheReadTokens": 34755214714,
-    "totalTokens": 35486569180,
-    "totalCost": 11137.929010291622
+    "cacheReadTokens": 34777616378,
+    "totalTokens": 35509085719,
+    "totalCost": 11140.62573469162
   },
   "agents": [
     {
@@ -52,12 +52,12 @@
     },
     {
       "id": "codex",
-      "inputTokens": 43422882,
-      "outputTokens": 8533221,
+      "inputTokens": 43509406,
+      "outputTokens": 8561572,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 2272695040,
-      "totalTokens": 2324651143,
-      "totalCost": 439.8873519999999,
+      "cacheReadTokens": 2295096704,
+      "totalTokens": 2347167682,
+      "totalCost": 442.58407639999996,
       "models": [
         "gpt-6.1-sol",
         "gpt-6.2-astra",
@@ -2804,21 +2804,21 @@
     },
     {
       "date": "2026-12-10",
-      "inputTokens": 3231285,
-      "outputTokens": 615136,
+      "inputTokens": 3317809,
+      "outputTokens": 643487,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 350000384,
-      "totalTokens": 353846805,
-      "totalCost": 47.6139684,
+      "cacheReadTokens": 372402048,
+      "totalTokens": 376363344,
+      "totalCost": 50.3106928,
       "agents": [
         {
           "id": "codex",
-          "inputTokens": 3231285,
-          "outputTokens": 615136,
+          "inputTokens": 3317809,
+          "outputTokens": 643487,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 350000384,
-          "totalTokens": 353846805,
-          "totalCost": 47.6139684,
+          "cacheReadTokens": 372402048,
+          "totalTokens": 376363344,
+          "totalCost": 50.3106928,
           "models": [
             "gpt-6.2-sol"
           ]
