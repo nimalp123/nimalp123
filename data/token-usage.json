@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T01:42:40.264Z",
+  "generatedAt": "2026-12-10T02:42:48.955Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -21,7 +21,7 @@
     "cacheCreationTokens": 468206131,
     "cacheReadTokens": 34174435066,
     "totalTokens": 34899597316,
-    "totalCost": 11696.57260444162
+    "totalCost": 11060.449485491621
   },
   "agents": [
     {
@@ -98,7 +98,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 57396992,
       "totalTokens": 59436772,
-      "totalCost": 41.97081122,
+      "totalCost": 21.817720970000003,
       "models": [
         "k3",
         "kimi-for-coding"
@@ -111,7 +111,7 @@
       "cacheCreationTokens": 421698,
       "cacheReadTokens": 4955442989,
       "totalTokens": 5132621424,
-      "totalCost": 2875.287983871598,
+      "totalCost": 2259.3179551716,
       "models": [
         "MiniMax-M3",
         "big-pickle",
@@ -979,7 +979,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 611328,
       "totalTokens": 731797,
-      "totalCost": 1.484775,
+      "totalCost": 0.7579845000000001,
       "agents": [
         {
           "id": "hermes",
@@ -1000,7 +1000,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 604160,
           "totalTokens": 721582,
-          "totalCost": 1.453581,
+          "totalCost": 0.7267905,
           "models": [
             "k3"
           ]
@@ -1014,7 +1014,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 9565440,
       "totalTokens": 10100063,
-      "totalCost": 9.389637400000005,
+      "totalCost": 4.709175700000002,
       "agents": [
         {
           "id": "hermes",
@@ -1035,7 +1035,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 9558272,
           "totalTokens": 10089934,
-          "totalCost": 9.360923400000004,
+          "totalCost": 4.680461700000002,
           "models": [
             "k3"
           ]
@@ -1049,7 +1049,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 24433664,
       "totalTokens": 25144136,
-      "totalCost": 17.947015199999996,
+      "totalCost": 8.989082099999997,
       "agents": [
         {
           "id": "hermes",
@@ -1070,7 +1070,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 24426496,
           "totalTokens": 25133950,
-          "totalCost": 17.915866199999996,
+          "totalCost": 8.957933099999998,
           "models": [
             "k3"
           ]
@@ -1176,7 +1176,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 15691776,
       "totalTokens": 16096922,
-      "totalCost": 11.5947299,
+      "totalCost": 5.82171095,
       "agents": [
         {
           "id": "hermes",
@@ -1197,7 +1197,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 15683072,
           "totalTokens": 16081395,
-          "totalCost": 11.5460379,
+          "totalCost": 5.77301895,
           "models": [
             "k3"
           ]
@@ -1269,7 +1269,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 2665216,
       "totalTokens": 3383375,
-      "totalCost": 4.51481966,
+      "totalCost": 3.2195428099999996,
       "agents": [
         {
           "id": "opencode",
@@ -1278,7 +1278,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 2665216,
           "totalTokens": 3383375,
-          "totalCost": 4.51481966,
+          "totalCost": 3.2195428099999996,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1295,7 +1295,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 282120967,
       "totalTokens": 295044726,
-      "totalCost": 161.37289525999967,
+      "totalCost": 144.73895620999986,
       "agents": [
         {
           "id": "opencode",
@@ -1304,7 +1304,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 282120967,
           "totalTokens": 295044726,
-          "totalCost": 161.37289525999967,
+          "totalCost": 144.73895620999986,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1322,7 +1322,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 212389376,
       "totalTokens": 225388842,
-      "totalCost": 121.77384574000013,
+      "totalCost": 99.46196689000008,
       "agents": [
         {
           "id": "opencode",
@@ -1331,7 +1331,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 212389376,
           "totalTokens": 225388842,
-          "totalCost": 121.77384574000013,
+          "totalCost": 99.46196689000008,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1349,7 +1349,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 85118208,
       "totalTokens": 91040879,
-      "totalCost": 55.50369811999999,
+      "totalCost": 43.97386472000003,
       "agents": [
         {
           "id": "opencode",
@@ -1358,7 +1358,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 85118208,
           "totalTokens": 91040879,
-          "totalCost": 55.50369811999999,
+          "totalCost": 43.97386472000003,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1376,7 +1376,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 133216512,
       "totalTokens": 140403772,
-      "totalCost": 91.10985810000004,
+      "totalCost": 69.7411018500001,
       "agents": [
         {
           "id": "opencode",
@@ -1385,7 +1385,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 133216512,
           "totalTokens": 140403772,
-          "totalCost": 91.10985810000004,
+          "totalCost": 69.7411018500001,
           "models": [
             "gpt-5.6-sol",
             "gpt-5.6-terra",
@@ -1402,7 +1402,7 @@
       "cacheCreationTokens": 399100,
       "cacheReadTokens": 349839320,
       "totalTokens": 360359207,
-      "totalCost": 156.09300183999983,
+      "totalCost": 123.47841033999988,
       "agents": [
         {
           "id": "opencode",
@@ -1411,7 +1411,7 @@
           "cacheCreationTokens": 399100,
           "cacheReadTokens": 349839320,
           "totalTokens": 360359207,
-          "totalCost": 156.09300183999983,
+          "totalCost": 123.47841033999988,
           "models": [
             "MiniMax-M3",
             "gpt-5.6-luna-fast",
@@ -1431,7 +1431,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 205028352,
       "totalTokens": 208696850,
-      "totalCost": 116.74172263999996,
+      "totalCost": 72.37157773999999,
       "agents": [
         {
           "id": "opencode",
@@ -1440,7 +1440,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 205028352,
           "totalTokens": 208696850,
-          "totalCost": 116.74172263999996,
+          "totalCost": 72.37157773999999,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1456,7 +1456,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 101408512,
       "totalTokens": 102641417,
-      "totalCost": 53.936667900000025,
+      "totalCost": 31.727128950000015,
       "agents": [
         {
           "id": "opencode",
@@ -1465,7 +1465,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 101408512,
           "totalTokens": 102641417,
-          "totalCost": 53.936667900000025,
+          "totalCost": 31.727128950000015,
           "models": [
             "gpt-5.6-sol",
             "k3"
@@ -1480,7 +1480,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 135265792,
       "totalTokens": 136249699,
-      "totalCost": 66.70597590000003,
+      "totalCost": 33.35298795000001,
       "agents": [
         {
           "id": "opencode",
@@ -1489,7 +1489,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 135265792,
           "totalTokens": 136249699,
-          "totalCost": 66.70597590000003,
+          "totalCost": 33.35298795000001,
           "models": [
             "k3"
           ]
@@ -1503,7 +1503,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 159476480,
       "totalTokens": 166223694,
-      "totalCost": 114.30583747999992,
+      "totalCost": 83.34627848,
       "agents": [
         {
           "id": "opencode",
@@ -1512,7 +1512,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 159476480,
           "totalTokens": 166223694,
-          "totalCost": 114.30583747999992,
+          "totalCost": 83.34627848,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1528,7 +1528,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 134676736,
       "totalTokens": 140198045,
-      "totalCost": 97.48874691999998,
+      "totalCost": 69.64941502,
       "agents": [
         {
           "id": "opencode",
@@ -1537,7 +1537,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 134676736,
           "totalTokens": 140198045,
-          "totalCost": 97.48874691999998,
+          "totalCost": 69.64941502,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1553,7 +1553,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 246037760,
       "totalTokens": 256276860,
-      "totalCost": 77.93139491999992,
+      "totalCost": 63.978352920000006,
       "agents": [
         {
           "id": "opencode",
@@ -1562,7 +1562,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 246037760,
           "totalTokens": 256276860,
-          "totalCost": 77.93139491999992,
+          "totalCost": 63.978352920000006,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1580,7 +1580,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 263570688,
       "totalTokens": 273553281,
-      "totalCost": 115.77822659999993,
+      "totalCost": 101.90065589999996,
       "agents": [
         {
           "id": "kimi",
@@ -1589,7 +1589,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 19200,
           "totalTokens": 23780,
-          "totalCost": 0.029772,
+          "totalCost": 0.014886,
           "models": [
             "k3"
           ]
@@ -1601,7 +1601,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 263551488,
           "totalTokens": 273529501,
-          "totalCost": 115.74845459999993,
+          "totalCost": 101.88576989999996,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1619,7 +1619,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 687641335,
       "totalTokens": 711427590,
-      "totalCost": 461.2721572399993,
+      "totalCost": 431.52486313999935,
       "agents": [
         {
           "id": "opencode",
@@ -1628,7 +1628,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 687641335,
           "totalTokens": 711427590,
-          "totalCost": 461.2721572399993,
+          "totalCost": 431.52486313999935,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1646,7 +1646,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 49685248,
       "totalTokens": 50353696,
-      "totalCost": 28.44317300000001,
+      "totalCost": 17.446091,
       "agents": [
         {
           "id": "opencode",
@@ -1655,7 +1655,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 49685248,
           "totalTokens": 50353696,
-          "totalCost": 28.44317300000001,
+          "totalCost": 17.446091,
           "models": [
             "gpt-5.6-sol",
             "k3"
@@ -1670,7 +1670,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 58194176,
       "totalTokens": 58956116,
-      "totalCost": 32.14282719999999,
+      "totalCost": 18.7016836,
       "agents": [
         {
           "id": "opencode",
@@ -1679,7 +1679,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 58194176,
           "totalTokens": 58956116,
-          "totalCost": 32.14282719999999,
+          "totalCost": 18.7016836,
           "models": [
             "gpt-5.6-sol",
             "k3"
@@ -1694,7 +1694,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 187081984,
       "totalTokens": 193133464,
-      "totalCost": 97.57387639999999,
+      "totalCost": 86.34322010000002,
       "agents": [
         {
           "id": "opencode",
@@ -1703,7 +1703,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 187081984,
           "totalTokens": 193133464,
-          "totalCost": 97.57387639999999,
+          "totalCost": 86.34322010000002,
           "models": [
             "gpt-5.6-sol",
             "gpt-5.6-terra",
@@ -1719,7 +1719,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 112974080,
       "totalTokens": 118538502,
-      "totalCost": 77.88573264000001,
+      "totalCost": 59.46136824000004,
       "agents": [
         {
           "id": "opencode",
@@ -1728,7 +1728,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 112974080,
           "totalTokens": 118538502,
-          "totalCost": 77.88573264000001,
+          "totalCost": 59.46136824000004,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1746,7 +1746,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 17687879,
       "totalTokens": 19160454,
-      "totalCost": 13.009742635,
+      "totalCost": 8.511418885000001,
       "agents": [
         {
           "id": "opencode",
@@ -1755,7 +1755,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 17687879,
           "totalTokens": 19160454,
-          "totalCost": 13.009742635,
+          "totalCost": 8.511418885000001,
           "models": [
             "gemini-3.6-flash",
             "gpt-5.6-luna-fast",
@@ -1773,7 +1773,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 332180736,
       "totalTokens": 344050904,
-      "totalCost": 201.02094587999986,
+      "totalCost": 180.83929008000007,
       "agents": [
         {
           "id": "opencode",
@@ -1782,7 +1782,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 332180736,
           "totalTokens": 344050904,
-          "totalCost": 201.02094587999986,
+          "totalCost": 180.83929008000007,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1799,7 +1799,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 44172032,
       "totalTokens": 45498726,
-      "totalCost": 26.474696900000005,
+      "totalCost": 20.406326749999998,
       "agents": [
         {
           "id": "opencode",
@@ -1808,7 +1808,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 44172032,
           "totalTokens": 45498726,
-          "totalCost": 26.474696900000005,
+          "totalCost": 20.406326749999998,
           "models": [
             "gpt-5.6-sol",
             "gpt-5.6-terra",
@@ -1825,7 +1825,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 364152064,
       "totalTokens": 373128449,
-      "totalCost": 225.30737901999984,
+      "totalCost": 173.45026237000005,
       "agents": [
         {
           "id": "opencode",
@@ -1834,7 +1834,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 364152064,
           "totalTokens": 373128449,
-          "totalCost": 225.30737901999984,
+          "totalCost": 173.45026237000005,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1851,7 +1851,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 118386446,
       "totalTokens": 124404793,
-      "totalCost": 52.91694293999993,
+      "totalCost": 41.79510608999994,
       "agents": [
         {
           "id": "opencode",
@@ -1860,7 +1860,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 118386446,
           "totalTokens": 124404793,
-          "totalCost": 52.91694293999993,
+          "totalCost": 41.79510608999994,
           "models": [
             "glm-5.2",
             "gpt-5.6-luna-fast",
@@ -1877,7 +1877,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 125342464,
       "totalTokens": 128276131,
-      "totalCost": 71.00939433999994,
+      "totalCost": 41.28455028999994,
       "agents": [
         {
           "id": "opencode",
@@ -1886,7 +1886,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 125342464,
           "totalTokens": 128276131,
-          "totalCost": 71.00939433999994,
+          "totalCost": 41.28455028999994,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1903,7 +1903,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 472590336,
       "totalTokens": 488036808,
-      "totalCost": 317.8721492600002,
+      "totalCost": 217.32445841000018,
       "agents": [
         {
           "id": "opencode",
@@ -1912,7 +1912,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 472590336,
           "totalTokens": 488036808,
-          "totalCost": 317.8721492600002,
+          "totalCost": 217.32445841000018,
           "models": [
             "gpt-5.6-luna-fast",
             "gpt-5.6-sol",
@@ -1929,7 +1929,7 @@
       "cacheCreationTokens": 0,
       "cacheReadTokens": 48181504,
       "totalTokens": 50335146,
-      "totalCost": 31.656169799999986,
+      "totalCost": 15.828084899999993,
       "agents": [
         {
           "id": "opencode",
@@ -1938,7 +1938,7 @@
           "cacheCreationTokens": 0,
           "cacheReadTokens": 48181504,
           "totalTokens": 50335146,
-          "totalCost": 31.656169799999986,
+          "totalCost": 15.828084899999993,
           "models": [
             "k3"
           ]
