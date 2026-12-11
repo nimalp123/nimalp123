@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T14:50:30.094Z",
+  "generatedAt": "2026-12-11T15:50:37.846Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -16,12 +16,12 @@
     "totalTokens": 331306029
   },
   "totals": {
-    "inputTokens": 225845192,
-    "outputTokens": 34768078,
+    "inputTokens": 225850010,
+    "outputTokens": 34771738,
     "cacheCreationTokens": 468206131,
-    "cacheReadTokens": 34860217210,
-    "totalTokens": 35593440683,
-    "totalCost": 11153.849441891622
+    "cacheReadTokens": 34862363770,
+    "totalTokens": 35595595721,
+    "totalCost": 11154.110333891622
   },
   "agents": [
     {
@@ -52,12 +52,12 @@
     },
     {
       "id": "codex",
-      "inputTokens": 45081618,
-      "outputTokens": 8743492,
+      "inputTokens": 45086436,
+      "outputTokens": 8747152,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 2377697536,
-      "totalTokens": 2431522646,
-      "totalCost": 455.80778359999994,
+      "cacheReadTokens": 2379844096,
+      "totalTokens": 2433677684,
+      "totalCost": 456.06867559999995,
       "models": [
         "gpt-6.1-sol",
         "gpt-6.2-astra",
@@ -2827,21 +2827,21 @@
     },
     {
       "date": "2026-12-11",
-      "inputTokens": 463812,
-      "outputTokens": 45859,
+      "inputTokens": 468630,
+      "outputTokens": 49519,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 20549120,
-      "totalTokens": 21058791,
-      "totalCost": 3.441126,
+      "cacheReadTokens": 22695680,
+      "totalTokens": 23213829,
+      "totalCost": 3.702018,
       "agents": [
         {
           "id": "codex",
-          "inputTokens": 463812,
-          "outputTokens": 45859,
+          "inputTokens": 468630,
+          "outputTokens": 49519,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 20549120,
-          "totalTokens": 21058791,
-          "totalCost": 3.441126,
+          "cacheReadTokens": 22695680,
+          "totalTokens": 23213829,
+          "totalCost": 3.702018,
           "models": [
             "gpt-6.2-sol"
           ]
