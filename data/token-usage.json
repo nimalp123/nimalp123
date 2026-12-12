@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T19:21:59.440Z",
+  "generatedAt": "2026-12-12T20:22:15.166Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -9,7 +9,7 @@
   },
   "claudeCloud": true,
   "codexAccount": {
-    "observedAt": "2026-12-12T17:21:18.181Z",
+    "observedAt": "2026-12-12T20:22:03.798Z",
     "totalTokens": 47433608246,
     "daily": [
       {
@@ -1055,27 +1055,27 @@
           {
             "model": "gpt-6.3-astra",
             "speed": "standard",
-            "share": 68.350057
+            "share": 73.442202
           },
           {
             "model": "gpt-6.2-sol",
             "speed": "standard",
-            "share": 29.560262
+            "share": 24.983592
           },
           {
             "model": "gpt-6.3-astra",
             "speed": "fast",
-            "share": 2.034596
+            "share": 1.53271
           },
           {
             "model": "gpt-6-luna",
             "speed": "standard",
-            "share": 0.054349
+            "share": 0.040943
           },
           {
             "model": "gpt-5.6-luna",
             "speed": "standard",
-            "share": 0.000735
+            "share": 0.000554
           }
         ]
       }
@@ -1090,12 +1090,12 @@
     "totalTokens": 2443236806
   },
   "totals": {
-    "inputTokens": 849764993,
-    "outputTokens": 139597110,
+    "inputTokens": 849877165,
+    "outputTokens": 139621737,
     "cacheCreationTokens": 507448391,
-    "cacheReadTokens": 59205455896,
-    "totalTokens": 60706464599,
-    "totalCost": 26253.040543905023
+    "cacheReadTokens": 59218216472,
+    "totalTokens": 60719361974,
+    "totalCost": 26255.111379425023
   },
   "agents": [
     {
@@ -1129,12 +1129,12 @@
     },
     {
       "id": "codex",
-      "inputTokens": 668985086,
-      "outputTokens": 102568190,
+      "inputTokens": 669097258,
+      "outputTokens": 102592817,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 24369130752,
-      "totalTokens": 25140684028,
-      "totalCost": 14922.775564159996,
+      "cacheReadTokens": 24381891328,
+      "totalTokens": 25153581403,
+      "totalCost": 14924.846399679995,
       "models": [
         "gpt-5",
         "gpt-5.3-codex-spark",
@@ -6416,21 +6416,21 @@
     },
     {
       "date": "2026-12-12",
-      "inputTokens": 401819,
-      "outputTokens": 86888,
+      "inputTokens": 513991,
+      "outputTokens": 111515,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 30640896,
-      "totalTokens": 31129603,
-      "totalCost": 4.28628012,
+      "cacheReadTokens": 43401472,
+      "totalTokens": 44026978,
+      "totalCost": 6.357115640000001,
       "agents": [
         {
           "id": "codex",
-          "inputTokens": 401819,
-          "outputTokens": 86888,
+          "inputTokens": 513991,
+          "outputTokens": 111515,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 30640896,
-          "totalTokens": 31129603,
-          "totalCost": 4.28628012,
+          "cacheReadTokens": 43401472,
+          "totalTokens": 44026978,
+          "totalCost": 6.357115640000001,
           "models": [
             "gpt-5.6-luna",
             "gpt-6.1-terra",
@@ -6441,8 +6441,8 @@
       "codexModels": [
         {
           "model": "gpt-6.2-sol",
-          "tokens": 28964737,
-          "estimatedCost": 4.1352796,
+          "tokens": 41594660,
+          "estimatedCost": 6.1957998000000005,
           "speeds": [
             {
               "speed": "fast",
@@ -6450,18 +6450,18 @@
             },
             {
               "speed": "standard",
-              "tokens": 28811155
+              "tokens": 41441078
             }
           ]
         },
         {
           "model": "gpt-5.6-luna",
-          "tokens": 1627267,
-          "estimatedCost": 0.05997032000000001,
+          "tokens": 1894719,
+          "estimatedCost": 0.07028564,
           "speeds": [
             {
               "speed": "standard",
-              "tokens": 1627267
+              "tokens": 1894719
             }
           ]
         },
