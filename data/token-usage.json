@@ -1,11 +1,654 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T05:52:31.331Z",
+  "generatedAt": "2026-12-12T06:49:05.503Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
     "version": "20.0.26",
-    "scope": "Local CLI usage on Nimal’s MacBook"
+    "scope": "Local CLI and recorded Claude Code Cloud usage"
+  },
+  "claudeCloud": true,
+  "codexAccount": {
+    "observedAt": "2026-12-12T06:42:03.438Z",
+    "totalTokens": 46913674542,
+    "daily": [
+      {
+        "date": "2026-03-10",
+        "tokens": 90138
+      },
+      {
+        "date": "2026-03-14",
+        "tokens": 266694
+      },
+      {
+        "date": "2026-03-18",
+        "tokens": 7767908
+      },
+      {
+        "date": "2026-04-02",
+        "tokens": 239302
+      },
+      {
+        "date": "2026-05-03",
+        "tokens": 3652035
+      },
+      {
+        "date": "2026-05-04",
+        "tokens": 229571
+      },
+      {
+        "date": "2026-05-09",
+        "tokens": 977710
+      },
+      {
+        "date": "2026-06-09",
+        "tokens": 14350853
+      },
+      {
+        "date": "2026-06-10",
+        "tokens": 37269841
+      },
+      {
+        "date": "2026-06-12",
+        "tokens": 785528
+      },
+      {
+        "date": "2026-06-13",
+        "tokens": 2828448
+      },
+      {
+        "date": "2026-06-14",
+        "tokens": 2210593
+      },
+      {
+        "date": "2026-06-15",
+        "tokens": 17889133
+      },
+      {
+        "date": "2026-06-16",
+        "tokens": 20193952
+      },
+      {
+        "date": "2026-06-17",
+        "tokens": 21716982
+      },
+      {
+        "date": "2026-06-18",
+        "tokens": 34747163
+      },
+      {
+        "date": "2026-06-23",
+        "tokens": 21797937
+      },
+      {
+        "date": "2026-06-24",
+        "tokens": 1696993
+      },
+      {
+        "date": "2026-06-27",
+        "tokens": 164751
+      },
+      {
+        "date": "2026-06-29",
+        "tokens": 164770
+      },
+      {
+        "date": "2026-06-30",
+        "tokens": 3445562
+      },
+      {
+        "date": "2026-07-01",
+        "tokens": 5636713
+      },
+      {
+        "date": "2026-07-02",
+        "tokens": 4901483
+      },
+      {
+        "date": "2026-07-03",
+        "tokens": 55729
+      },
+      {
+        "date": "2026-07-04",
+        "tokens": 29998
+      },
+      {
+        "date": "2026-07-05",
+        "tokens": 4804314
+      },
+      {
+        "date": "2026-07-06",
+        "tokens": 10045
+      },
+      {
+        "date": "2026-07-07",
+        "tokens": 676567
+      },
+      {
+        "date": "2026-07-08",
+        "tokens": 15864
+      },
+      {
+        "date": "2026-07-09",
+        "tokens": 9963327
+      },
+      {
+        "date": "2026-07-10",
+        "tokens": 10068
+      },
+      {
+        "date": "2026-07-11",
+        "tokens": 10075
+      },
+      {
+        "date": "2026-07-12",
+        "tokens": 10154
+      },
+      {
+        "date": "2026-07-13",
+        "tokens": 490728985
+      },
+      {
+        "date": "2026-07-14",
+        "tokens": 815508706
+      },
+      {
+        "date": "2026-07-15",
+        "tokens": 345435617
+      },
+      {
+        "date": "2026-07-16",
+        "tokens": 10062
+      },
+      {
+        "date": "2026-07-17",
+        "tokens": 10004
+      },
+      {
+        "date": "2026-07-18",
+        "tokens": 10009
+      },
+      {
+        "date": "2026-07-19",
+        "tokens": 8467451
+      },
+      {
+        "date": "2026-07-20",
+        "tokens": 10078
+      },
+      {
+        "date": "2026-07-21",
+        "tokens": 10102
+      },
+      {
+        "date": "2026-07-22",
+        "tokens": 321618843
+      },
+      {
+        "date": "2026-07-23",
+        "tokens": 28929339
+      },
+      {
+        "date": "2026-07-24",
+        "tokens": 10080
+      },
+      {
+        "date": "2026-07-25",
+        "tokens": 2761378
+      },
+      {
+        "date": "2026-07-26",
+        "tokens": 10111
+      },
+      {
+        "date": "2026-07-27",
+        "tokens": 10083
+      },
+      {
+        "date": "2026-07-28",
+        "tokens": 202402
+      },
+      {
+        "date": "2026-07-29",
+        "tokens": 49948756
+      },
+      {
+        "date": "2026-07-30",
+        "tokens": 83320495
+      },
+      {
+        "date": "2026-07-31",
+        "tokens": 78157824
+      },
+      {
+        "date": "2026-08-01",
+        "tokens": 18534415
+      },
+      {
+        "date": "2026-08-02",
+        "tokens": 11314720
+      },
+      {
+        "date": "2026-08-03",
+        "tokens": 1409773
+      },
+      {
+        "date": "2026-08-04",
+        "tokens": 63908077
+      },
+      {
+        "date": "2026-08-05",
+        "tokens": 260922842
+      },
+      {
+        "date": "2026-08-06",
+        "tokens": 297926664
+      },
+      {
+        "date": "2026-08-07",
+        "tokens": 57334201
+      },
+      {
+        "date": "2026-08-08",
+        "tokens": 40962973
+      },
+      {
+        "date": "2026-08-09",
+        "tokens": 89823663
+      },
+      {
+        "date": "2026-08-10",
+        "tokens": 202685631
+      },
+      {
+        "date": "2026-08-11",
+        "tokens": 155832368
+      },
+      {
+        "date": "2026-08-12",
+        "tokens": 31185164
+      },
+      {
+        "date": "2026-08-13",
+        "tokens": 188013
+      },
+      {
+        "date": "2026-08-14",
+        "tokens": 13824786
+      },
+      {
+        "date": "2026-08-15",
+        "tokens": 107872544
+      },
+      {
+        "date": "2026-08-16",
+        "tokens": 43874182
+      },
+      {
+        "date": "2026-08-17",
+        "tokens": 263531895
+      },
+      {
+        "date": "2026-08-18",
+        "tokens": 439449126
+      },
+      {
+        "date": "2026-08-19",
+        "tokens": 272002762
+      },
+      {
+        "date": "2026-08-22",
+        "tokens": 725825
+      },
+      {
+        "date": "2026-08-24",
+        "tokens": 160374885
+      },
+      {
+        "date": "2026-08-25",
+        "tokens": 68493903
+      },
+      {
+        "date": "2026-08-26",
+        "tokens": 6554338
+      },
+      {
+        "date": "2026-08-27",
+        "tokens": 77243515
+      },
+      {
+        "date": "2026-08-28",
+        "tokens": 226461953
+      },
+      {
+        "date": "2026-08-30",
+        "tokens": 179509319
+      },
+      {
+        "date": "2026-08-31",
+        "tokens": 17827717
+      },
+      {
+        "date": "2026-09-01",
+        "tokens": 37280663
+      },
+      {
+        "date": "2026-09-02",
+        "tokens": 69745861
+      },
+      {
+        "date": "2026-09-03",
+        "tokens": 184331355
+      },
+      {
+        "date": "2026-09-04",
+        "tokens": 53247809
+      },
+      {
+        "date": "2026-09-05",
+        "tokens": 13579221
+      },
+      {
+        "date": "2026-09-06",
+        "tokens": 16435731
+      },
+      {
+        "date": "2026-09-07",
+        "tokens": 35026706
+      },
+      {
+        "date": "2026-09-08",
+        "tokens": 8685573
+      },
+      {
+        "date": "2026-09-09",
+        "tokens": 15891874
+      },
+      {
+        "date": "2026-09-15",
+        "tokens": 175523
+      },
+      {
+        "date": "2026-09-16",
+        "tokens": 85560233
+      },
+      {
+        "date": "2026-09-17",
+        "tokens": 9319888
+      },
+      {
+        "date": "2026-09-18",
+        "tokens": 19128514
+      },
+      {
+        "date": "2026-09-19",
+        "tokens": 185339
+      },
+      {
+        "date": "2026-09-21",
+        "tokens": 130804
+      },
+      {
+        "date": "2026-09-22",
+        "tokens": 320657654
+      },
+      {
+        "date": "2026-09-23",
+        "tokens": 40144039
+      },
+      {
+        "date": "2026-09-24",
+        "tokens": 90573312
+      },
+      {
+        "date": "2026-09-25",
+        "tokens": 91534996
+      },
+      {
+        "date": "2026-09-26",
+        "tokens": 13477798
+      },
+      {
+        "date": "2026-09-27",
+        "tokens": 8567421
+      },
+      {
+        "date": "2026-09-28",
+        "tokens": 1220661282
+      },
+      {
+        "date": "2026-09-29",
+        "tokens": 876961016
+      },
+      {
+        "date": "2026-09-30",
+        "tokens": 725762989
+      },
+      {
+        "date": "2026-10-01",
+        "tokens": 718724491
+      },
+      {
+        "date": "2026-10-02",
+        "tokens": 703453626
+      },
+      {
+        "date": "2026-10-03",
+        "tokens": 270358704
+      },
+      {
+        "date": "2026-10-04",
+        "tokens": 513758764
+      },
+      {
+        "date": "2026-10-05",
+        "tokens": 772612465
+      },
+      {
+        "date": "2026-10-06",
+        "tokens": 3067021985
+      },
+      {
+        "date": "2026-10-07",
+        "tokens": 2872487091
+      },
+      {
+        "date": "2026-10-08",
+        "tokens": 519996808
+      },
+      {
+        "date": "2026-10-09",
+        "tokens": 353374866
+      },
+      {
+        "date": "2026-10-10",
+        "tokens": 621955676
+      },
+      {
+        "date": "2026-10-11",
+        "tokens": 692110671
+      },
+      {
+        "date": "2026-10-12",
+        "tokens": 803216880
+      },
+      {
+        "date": "2026-10-13",
+        "tokens": 563660732
+      },
+      {
+        "date": "2026-10-14",
+        "tokens": 533308935
+      },
+      {
+        "date": "2026-10-15",
+        "tokens": 743528177
+      },
+      {
+        "date": "2026-10-16",
+        "tokens": 1316105736
+      },
+      {
+        "date": "2026-10-17",
+        "tokens": 1792780534
+      },
+      {
+        "date": "2026-10-18",
+        "tokens": 1237222886
+      },
+      {
+        "date": "2026-10-19",
+        "tokens": 496233662
+      },
+      {
+        "date": "2026-10-20",
+        "tokens": 354837552
+      },
+      {
+        "date": "2026-10-21",
+        "tokens": 231230787
+      },
+      {
+        "date": "2026-10-22",
+        "tokens": 215514103
+      },
+      {
+        "date": "2026-10-23",
+        "tokens": 269444503
+      },
+      {
+        "date": "2026-10-24",
+        "tokens": 598035961
+      },
+      {
+        "date": "2026-10-25",
+        "tokens": 482801649
+      },
+      {
+        "date": "2026-10-26",
+        "tokens": 1404448872
+      },
+      {
+        "date": "2026-10-27",
+        "tokens": 957459510
+      },
+      {
+        "date": "2026-10-28",
+        "tokens": 256980451
+      },
+      {
+        "date": "2026-10-29",
+        "tokens": 110265452
+      },
+      {
+        "date": "2026-11-03",
+        "tokens": 29087006
+      },
+      {
+        "date": "2026-11-04",
+        "tokens": 570343384
+      },
+      {
+        "date": "2026-11-05",
+        "tokens": 1142015912
+      },
+      {
+        "date": "2026-11-06",
+        "tokens": 1760475591
+      },
+      {
+        "date": "2026-11-07",
+        "tokens": 448139229
+      },
+      {
+        "date": "2026-11-08",
+        "tokens": 546452761
+      },
+      {
+        "date": "2026-11-09",
+        "tokens": 470082222
+      },
+      {
+        "date": "2026-11-10",
+        "tokens": 774133119
+      },
+      {
+        "date": "2026-11-11",
+        "tokens": 1385747929
+      },
+      {
+        "date": "2026-11-12",
+        "tokens": 939059845
+      },
+      {
+        "date": "2026-11-13",
+        "tokens": 941873627
+      },
+      {
+        "date": "2026-11-14",
+        "tokens": 1327234426
+      },
+      {
+        "date": "2026-11-15",
+        "tokens": 56262916
+      },
+      {
+        "date": "2026-11-16",
+        "tokens": 39320951
+      },
+      {
+        "date": "2026-11-17",
+        "tokens": 5168390
+      },
+      {
+        "date": "2026-11-18",
+        "tokens": 39571059
+      },
+      {
+        "date": "2026-11-20",
+        "tokens": 4520991
+      },
+      {
+        "date": "2026-11-21",
+        "tokens": 451648849
+      },
+      {
+        "date": "2026-11-22",
+        "tokens": 8825052
+      },
+      {
+        "date": "2026-11-28",
+        "tokens": 1260281
+      },
+      {
+        "date": "2026-12-01",
+        "tokens": 94204742
+      },
+      {
+        "date": "2026-12-02",
+        "tokens": 10467309
+      },
+      {
+        "date": "2026-12-05",
+        "tokens": 2041167
+      },
+      {
+        "date": "2026-12-08",
+        "tokens": 714960170
+      },
+      {
+        "date": "2026-12-09",
+        "tokens": 430631238
+      },
+      {
+        "date": "2026-12-10",
+        "tokens": 1308574273
+      },
+      {
+        "date": "2026-12-11",
+        "tokens": 448029193
+      }
+    ]
   },
   "coverage": {
     "from": "2026-05-11",
@@ -16,12 +659,12 @@
     "totalTokens": 331306029
   },
   "totals": {
-    "inputTokens": 226875412,
-    "outputTokens": 34982453,
-    "cacheCreationTokens": 468206131,
-    "cacheReadTokens": 35057925114,
-    "totalTokens": 35792393182,
-    "totalCost": 11177.824422291622
+    "inputTokens": 227624185,
+    "outputTokens": 46039128,
+    "cacheCreationTokens": 507448391,
+    "cacheReadTokens": 37430274840,
+    "totalTokens": 38215790616,
+    "totalCost": 12364.367896391625
   },
   "agents": [
     {
@@ -40,24 +683,27 @@
     },
     {
       "id": "claude",
-      "inputTokens": 189888,
-      "outputTokens": 13950035,
-      "cacheCreationTokens": 467784433,
-      "cacheReadTokens": 27255652890,
-      "totalTokens": 27737577246,
-      "totalCost": 8230.342374000018,
+      "inputTokens": 206221,
+      "outputTokens": 24954369,
+      "cacheCreationTokens": 507026693,
+      "cacheReadTokens": 29609458360,
+      "totalTokens": 30141645643,
+      "totalCost": 9413.043132500019,
       "models": [
+        "claude-fable-5-2",
+        "claude-opus-4-7",
+        "claude-opus-4-8",
         "claude-opus-5-5"
       ]
     },
     {
       "id": "codex",
-      "inputTokens": 46111838,
-      "outputTokens": 8957867,
+      "inputTokens": 46844278,
+      "outputTokens": 9010208,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 2575405440,
-      "totalTokens": 2630475145,
-      "totalCost": 479.78276399999993,
+      "cacheReadTokens": 2593949696,
+      "totalTokens": 2649804182,
+      "totalCost": 483.62547959999995,
       "models": [
         "gpt-6.1-sol",
         "gpt-6.2-astra",
@@ -157,6 +803,29 @@
           "totalCost": 0.007059159999999999,
           "models": [
             "kimi-for-coding"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-05-28",
+      "inputTokens": 205,
+      "outputTokens": 87618,
+      "cacheCreationTokens": 554530,
+      "cacheReadTokens": 15710359,
+      "totalTokens": 16352712,
+      "totalCost": 15.591954499999998,
+      "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 205,
+          "outputTokens": 87618,
+          "cacheCreationTokens": 554530,
+          "cacheReadTokens": 15710359,
+          "totalTokens": 16352712,
+          "totalCost": 15.591954499999998,
+          "models": [
+            "claude-opus-4-7"
           ]
         }
       ]
@@ -2039,21 +2708,21 @@
     },
     {
       "date": "2026-09-23",
-      "inputTokens": 1555278,
-      "outputTokens": 1396295,
-      "cacheCreationTokens": 19865766,
-      "cacheReadTokens": 878789060,
-      "totalTokens": 901619019,
-      "totalCost": 315.7978849999995,
+      "inputTokens": 1555316,
+      "outputTokens": 1403073,
+      "cacheCreationTokens": 19978478,
+      "cacheReadTokens": 880050340,
+      "totalTokens": 902999827,
+      "totalCost": 317.08754899999934,
       "agents": [
         {
           "id": "claude",
-          "inputTokens": 9086,
-          "outputTokens": 1363484,
-          "cacheCreationTokens": 19865766,
-          "cacheReadTokens": 870583876,
-          "totalTokens": 891822212,
-          "totalCost": 310.6101541999995,
+          "inputTokens": 9124,
+          "outputTokens": 1370262,
+          "cacheCreationTokens": 19978478,
+          "cacheReadTokens": 871845156,
+          "totalTokens": 893203020,
+          "totalCost": 311.89981819999934,
           "models": [
             "claude-opus-5-5"
           ]
@@ -2583,22 +3252,22 @@
       ]
     },
     {
-      "date": "2026-11-09",
-      "inputTokens": 20,
-      "outputTokens": 19182,
-      "cacheCreationTokens": 231004,
-      "cacheReadTokens": 2117830,
-      "totalTokens": 2368036,
-      "totalCost": 2.6553180000000007,
+      "date": "2026-10-15",
+      "inputTokens": 4501,
+      "outputTokens": 2064910,
+      "cacheCreationTokens": 10189357,
+      "cacheReadTokens": 574401377,
+      "totalTokens": 586660145,
+      "totalCost": 237.7113354,
       "agents": [
         {
           "id": "claude",
-          "inputTokens": 20,
-          "outputTokens": 19182,
-          "cacheCreationTokens": 231004,
-          "cacheReadTokens": 2117830,
-          "totalTokens": 2368036,
-          "totalCost": 2.6553180000000007,
+          "inputTokens": 4501,
+          "outputTokens": 2064910,
+          "cacheCreationTokens": 10189357,
+          "cacheReadTokens": 574401377,
+          "totalTokens": 586660145,
+          "totalCost": 237.7113354,
           "models": [
             "claude-opus-5-5"
           ]
@@ -2606,23 +3275,233 @@
       ]
     },
     {
-      "date": "2026-11-11",
-      "inputTokens": 4,
-      "outputTokens": 57398,
-      "cacheCreationTokens": 63171,
-      "cacheReadTokens": 3184,
-      "totalTokens": 123757,
-      "totalCost": 1.6539808000000003,
+      "date": "2026-10-16",
+      "inputTokens": 3480,
+      "outputTokens": 1993814,
+      "cacheCreationTokens": 6507312,
+      "cacheReadTokens": 585941010,
+      "totalTokens": 594445616,
+      "totalCost": 209.13689800000066,
       "agents": [
         {
           "id": "claude",
-          "inputTokens": 4,
-          "outputTokens": 57398,
-          "cacheCreationTokens": 63171,
-          "cacheReadTokens": 3184,
-          "totalTokens": 123757,
-          "totalCost": 1.6539808000000003,
+          "inputTokens": 3480,
+          "outputTokens": 1993814,
+          "cacheCreationTokens": 6507312,
+          "cacheReadTokens": 585941010,
+          "totalTokens": 594445616,
+          "totalCost": 209.13689800000066,
           "models": [
+            "claude-opus-5-5"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "inputTokens": 136,
+      "outputTokens": 430228,
+      "cacheCreationTokens": 1260753,
+      "cacheReadTokens": 9492065,
+      "totalTokens": 11183182,
+      "totalCost": 20.589541000000004,
+      "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 136,
+          "outputTokens": 430228,
+          "cacheCreationTokens": 1260753,
+          "cacheReadTokens": 9492065,
+          "totalTokens": 11183182,
+          "totalCost": 20.589541000000004,
+          "models": [
+            "claude-opus-5-5"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "inputTokens": 110,
+      "outputTokens": 111641,
+      "cacheCreationTokens": 1008769,
+      "cacheReadTokens": 9368545,
+      "totalTokens": 10489065,
+      "totalCost": 12.177121000000003,
+      "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 110,
+          "outputTokens": 111641,
+          "cacheCreationTokens": 1008769,
+          "cacheReadTokens": 9368545,
+          "totalTokens": 10489065,
+          "totalCost": 12.177121000000003,
+          "models": [
+            "claude-opus-5-5"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "inputTokens": 26,
+      "outputTokens": 10772,
+      "cacheCreationTokens": 459161,
+      "cacheReadTokens": 1382163,
+      "totalTokens": 1852122,
+      "totalCost": 4.1652646,
+      "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 26,
+          "outputTokens": 10772,
+          "cacheCreationTokens": 459161,
+          "cacheReadTokens": 1382163,
+          "totalTokens": 1852122,
+          "totalCost": 4.1652646,
+          "models": [
+            "claude-opus-5-5"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "inputTokens": 600,
+      "outputTokens": 253262,
+      "cacheCreationTokens": 1251443,
+      "cacheReadTokens": 64425208,
+      "totalTokens": 65930513,
+      "totalCost": 27.96422559999999,
+      "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 600,
+          "outputTokens": 253262,
+          "cacheCreationTokens": 1251443,
+          "cacheReadTokens": 64425208,
+          "totalTokens": 65930513,
+          "totalCost": 27.96422559999999,
+          "models": [
+            "claude-opus-5-5"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "inputTokens": 1722,
+      "outputTokens": 2328351,
+      "cacheCreationTokens": 5073702,
+      "cacheReadTokens": 287620268,
+      "totalTokens": 295024043,
+      "totalCost": 227.07687939999897,
+      "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 1722,
+          "outputTokens": 2328351,
+          "cacheCreationTokens": 5073702,
+          "cacheReadTokens": 287620268,
+          "totalTokens": 295024043,
+          "totalCost": 227.07687939999897,
+          "models": [
+            "claude-opus-4-8",
+            "claude-opus-5-5"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "inputTokens": 192,
+      "outputTokens": 91737,
+      "cacheCreationTokens": 695688,
+      "cacheReadTokens": 11922804,
+      "totalTokens": 12710421,
+      "totalCost": 10.514616799999988,
+      "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 192,
+          "outputTokens": 91737,
+          "cacheCreationTokens": 695688,
+          "cacheReadTokens": 11922804,
+          "totalTokens": 12710421,
+          "totalCost": 10.514616799999988,
+          "models": [
+            "claude-fable-5-2",
+            "claude-opus-5-5"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "inputTokens": 1203,
+      "outputTokens": 832291,
+      "cacheCreationTokens": 3612326,
+      "cacheReadTokens": 204912569,
+      "totalTokens": 209358389,
+      "totalCost": 132.08099380000016,
+      "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 1203,
+          "outputTokens": 832291,
+          "cacheCreationTokens": 3612326,
+          "cacheReadTokens": 204912569,
+          "totalTokens": 209358389,
+          "totalCost": 132.08099380000016,
+          "models": [
+            "claude-fable-5-2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "inputTokens": 985,
+      "outputTokens": 609463,
+      "cacheCreationTokens": 1222596,
+      "cacheReadTokens": 126850085,
+      "totalTokens": 128683129,
+      "totalCost": 47.343984999999925,
+      "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 985,
+          "outputTokens": 609463,
+          "cacheCreationTokens": 1222596,
+          "cacheReadTokens": 126850085,
+          "totalTokens": 128683129,
+          "totalCost": 47.343984999999925,
+          "models": [
+            "claude-opus-5-5"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "inputTokens": 688,
+      "outputTokens": 487635,
+      "cacheCreationTokens": 3212671,
+      "cacheReadTokens": 151030066,
+      "totalTokens": 154731060,
+      "totalCost": 85.93396520000003,
+      "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 688,
+          "outputTokens": 487635,
+          "cacheCreationTokens": 3212671,
+          "cacheReadTokens": 151030066,
+          "totalTokens": 154731060,
+          "totalCost": 85.93396520000003,
+          "models": [
+            "claude-fable-5-2",
             "claude-opus-5-5"
           ]
         }
@@ -2630,21 +3509,21 @@
     },
     {
       "date": "2026-11-13",
-      "inputTokens": 36,
-      "outputTokens": 27972,
-      "cacheCreationTokens": 137514,
-      "cacheReadTokens": 1567265,
-      "totalTokens": 1732787,
-      "totalCost": 1.9731489999999996,
+      "inputTokens": 2053,
+      "outputTokens": 1282746,
+      "cacheCreationTokens": 2975957,
+      "cacheReadTokens": 264277885,
+      "totalTokens": 268538641,
+      "totalCost": 102.326365,
       "agents": [
         {
           "id": "claude",
-          "inputTokens": 36,
-          "outputTokens": 27972,
-          "cacheCreationTokens": 137514,
-          "cacheReadTokens": 1567265,
-          "totalTokens": 1732787,
-          "totalCost": 1.9731489999999996,
+          "inputTokens": 2053,
+          "outputTokens": 1282746,
+          "cacheCreationTokens": 2975957,
+          "cacheReadTokens": 264277885,
+          "totalTokens": 268538641,
+          "totalCost": 102.326365,
           "models": [
             "claude-opus-5-5"
           ]
@@ -2653,13 +3532,25 @@
     },
     {
       "date": "2026-11-21",
-      "inputTokens": 25207,
-      "outputTokens": 1495,
-      "cacheCreationTokens": 0,
-      "cacheReadTokens": 169984,
-      "totalTokens": 196686,
-      "totalCost": 0.0823624,
+      "inputTokens": 25461,
+      "outputTokens": 307292,
+      "cacheCreationTokens": 793202,
+      "cacheReadTokens": 33537541,
+      "totalTokens": 34663496,
+      "totalCost": 31.6810178,
       "agents": [
+        {
+          "id": "claude",
+          "inputTokens": 254,
+          "outputTokens": 305797,
+          "cacheCreationTokens": 793202,
+          "cacheReadTokens": 33367557,
+          "totalTokens": 34466810,
+          "totalCost": 31.5986554,
+          "models": [
+            "claude-fable-5-2"
+          ]
+        },
         {
           "id": "codex",
           "inputTokens": 25207,
@@ -2745,22 +3636,23 @@
     },
     {
       "date": "2026-12-08",
-      "inputTokens": 4490098,
-      "outputTokens": 667605,
-      "cacheCreationTokens": 105673,
-      "cacheReadTokens": 488462336,
-      "totalTokens": 493725712,
-      "totalCost": 105.78808160000001,
+      "inputTokens": 4490298,
+      "outputTokens": 879448,
+      "cacheCreationTokens": 849443,
+      "cacheReadTokens": 503992844,
+      "totalTokens": 510212033,
+      "totalCost": 129.26982320000002,
       "agents": [
         {
           "id": "claude",
-          "inputTokens": 2,
-          "outputTokens": 34,
-          "cacheCreationTokens": 105673,
-          "cacheReadTokens": 0,
-          "totalTokens": 105709,
-          "totalCost": 0.8460719999999999,
+          "inputTokens": 202,
+          "outputTokens": 211877,
+          "cacheCreationTokens": 849443,
+          "cacheReadTokens": 15530508,
+          "totalTokens": 16592030,
+          "totalCost": 24.3278136,
           "models": [
+            "claude-fable-5-2",
             "claude-opus-5-5"
           ]
         },
@@ -2827,21 +3719,21 @@
     },
     {
       "date": "2026-12-11",
-      "inputTokens": 1494032,
-      "outputTokens": 260234,
+      "inputTokens": 2226472,
+      "outputTokens": 312575,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 218257024,
-      "totalTokens": 220011290,
-      "totalCost": 27.4161064,
+      "cacheReadTokens": 236801280,
+      "totalTokens": 239340327,
+      "totalCost": 31.258822,
       "agents": [
         {
           "id": "codex",
-          "inputTokens": 1494032,
-          "outputTokens": 260234,
+          "inputTokens": 2226472,
+          "outputTokens": 312575,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 218257024,
-          "totalTokens": 220011290,
-          "totalCost": 27.4161064,
+          "cacheReadTokens": 236801280,
+          "totalTokens": 239340327,
+          "totalCost": 31.258822,
           "models": [
             "gpt-6.2-sol"
           ]
