@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T10:31:06.040Z",
+  "generatedAt": "2026-12-14T11:31:19.620Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -1115,12 +1115,12 @@
     "totalTokens": 2443236806
   },
   "totals": {
-    "inputTokens": 858693991,
-    "outputTokens": 140819377,
+    "inputTokens": 858841554,
+    "outputTokens": 140827819,
     "cacheCreationTokens": 507448391,
-    "cacheReadTokens": 60206760870,
-    "totalTokens": 61717920838,
-    "totalCost": 25156.833193915023
+    "cacheReadTokens": 60215664467,
+    "totalTokens": 61726980440,
+    "totalCost": 25159.056901955024
   },
   "agents": [
     {
@@ -1154,12 +1154,12 @@
     },
     {
       "id": "codex",
-      "inputTokens": 677914084,
-      "outputTokens": 103790457,
+      "inputTokens": 678061647,
+      "outputTokens": 103798899,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 25370435726,
-      "totalTokens": 26152140267,
-      "totalCost": 13826.568214169993,
+      "cacheReadTokens": 25379339323,
+      "totalTokens": 26161199869,
+      "totalCost": 13828.791922209992,
       "models": [
         "gpt-5",
         "gpt-5.3-codex-spark",
@@ -6614,21 +6614,21 @@
     },
     {
       "date": "2026-12-14",
-      "inputTokens": 393309,
-      "outputTokens": 29841,
+      "inputTokens": 540872,
+      "outputTokens": 38283,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 19280572,
-      "totalTokens": 19703722,
-      "totalCost": 7.1336821399999994,
+      "cacheReadTokens": 28184169,
+      "totalTokens": 28763324,
+      "totalCost": 9.35739018,
       "agents": [
         {
           "id": "codex",
-          "inputTokens": 393309,
-          "outputTokens": 29841,
+          "inputTokens": 540872,
+          "outputTokens": 38283,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 19280572,
-          "totalTokens": 19703722,
-          "totalCost": 7.1336821399999994,
+          "cacheReadTokens": 28184169,
+          "totalTokens": 28763324,
+          "totalCost": 9.35739018,
           "models": [
             "gpt-5.6-luna",
             "gpt-6.1-terra",
@@ -6640,12 +6640,12 @@
       "codexModels": [
         {
           "model": "gpt-6.2-sol",
-          "tokens": 13922223,
-          "estimatedCost": 3.6339079999999995,
+          "tokens": 22880980,
+          "estimatedCost": 5.832182599999999,
           "speeds": [
             {
               "speed": "fast",
-              "tokens": 13922223
+              "tokens": 22880980
             }
           ]
         },
@@ -6673,16 +6673,20 @@
         },
         {
           "model": "gpt-5.6-luna",
-          "tokens": 76797,
-          "estimatedCost": 0.01731764,
+          "tokens": 177642,
+          "estimatedCost": 0.04275108,
           "speeds": [
             {
               "speed": "fast",
-              "tokens": 27728
+              "tokens": 73117
             },
             {
               "speed": "standard",
               "tokens": 49069
+            },
+            {
+              "speed": "unknown",
+              "tokens": 55456
             }
           ]
         }
