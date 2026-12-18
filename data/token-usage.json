@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T07:18:47.993Z",
+  "generatedAt": "2026-12-18T08:19:01.066Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -1198,19 +1198,19 @@
   },
   "coverage": {
     "from": "2026-03-18",
-    "through": "2026-12-17"
+    "through": "2026-12-18"
   },
   "pricingGap": {
     "modelCount": 6,
     "totalTokens": 2443236806
   },
   "totals": {
-    "inputTokens": 864464573,
-    "outputTokens": 141583495,
+    "inputTokens": 865106527,
+    "outputTokens": 141602372,
     "cacheCreationTokens": 507448391,
-    "cacheReadTokens": 61172241215,
-    "totalTokens": 62689935883,
-    "totalCost": 27036.08441418502
+    "cacheReadTokens": 61182666020,
+    "totalTokens": 62701021519,
+    "totalCost": 27045.40156278502
   },
   "agents": [
     {
@@ -1244,12 +1244,12 @@
     },
     {
       "id": "codex",
-      "inputTokens": 683684666,
-      "outputTokens": 104554575,
+      "inputTokens": 684326620,
+      "outputTokens": 104573452,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 26335916071,
-      "totalTokens": 27124155312,
-      "totalCost": 15705.819434439994,
+      "cacheReadTokens": 26346340876,
+      "totalTokens": 27135240948,
+      "totalCost": 15715.136583039995,
       "models": [
         "gpt-5",
         "gpt-5.3-codex-spark",
@@ -6932,23 +6932,24 @@
     },
     {
       "date": "2026-12-17",
-      "inputTokens": 1143826,
-      "outputTokens": 122120,
+      "inputTokens": 1766516,
+      "outputTokens": 136639,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 253904989,
-      "totalTokens": 255170935,
-      "totalCost": 101.50043575000002,
+      "cacheReadTokens": 260802840,
+      "totalTokens": 262705995,
+      "totalCost": 109.94797755000002,
       "agents": [
         {
           "id": "codex",
-          "inputTokens": 1143826,
-          "outputTokens": 122120,
+          "inputTokens": 1766516,
+          "outputTokens": 136639,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 253904989,
-          "totalTokens": 255170935,
-          "totalCost": 101.50043575000002,
+          "cacheReadTokens": 260802840,
+          "totalTokens": 262705995,
+          "totalCost": 109.94797755000002,
           "models": [
             "gpt-6.1-terra",
+            "gpt-6.2-astra",
             "gpt-6.2-sol"
           ]
         }
@@ -6956,12 +6957,12 @@
       "codexModels": [
         {
           "model": "gpt-6.2-sol",
-          "tokens": 254306188,
-          "estimatedCost": 101.34973600000002,
+          "tokens": 261058661,
+          "estimatedCost": 106.94824980000001,
           "speeds": [
             {
               "speed": "fast",
-              "tokens": 254306188
+              "tokens": 261058661
             }
           ]
         },
@@ -6973,6 +6974,53 @@
             {
               "speed": "standard",
               "tokens": 864747
+            }
+          ]
+        },
+        {
+          "model": "gpt-6.2-astra",
+          "tokens": 782587,
+          "estimatedCost": 2.8490279999999997,
+          "speeds": [
+            {
+              "speed": "fast",
+              "tokens": 782587
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "inputTokens": 19264,
+      "outputTokens": 4358,
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 3526954,
+      "totalTokens": 3550576,
+      "totalCost": 0.8696068,
+      "agents": [
+        {
+          "id": "codex",
+          "inputTokens": 19264,
+          "outputTokens": 4358,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3526954,
+          "totalTokens": 3550576,
+          "totalCost": 0.8696068,
+          "models": [
+            "gpt-6.2-sol"
+          ]
+        }
+      ],
+      "codexModels": [
+        {
+          "model": "gpt-6.2-sol",
+          "tokens": 3550576,
+          "estimatedCost": 0.8696068,
+          "speeds": [
+            {
+              "speed": "fast",
+              "tokens": 3550576
             }
           ]
         }
