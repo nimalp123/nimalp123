@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T12:06:39.010Z",
+  "generatedAt": "2026-12-31T13:06:54.859Z",
   "timezone": "America/Los_Angeles",
   "source": {
     "tool": "ccusage",
@@ -9,8 +9,8 @@
   },
   "claudeCloud": true,
   "codexAccount": {
-    "observedAt": "2026-12-31T11:06:11.021Z",
-    "totalTokens": 60074512626,
+    "observedAt": "2026-12-31T13:06:44.157Z",
+    "totalTokens": 60078036227,
     "daily": [
       {
         "date": "2026-03-10",
@@ -726,7 +726,7 @@
       },
       {
         "date": "2026-12-31",
-        "tokens": 39769884
+        "tokens": 43293485
       }
     ],
     "modelActivity": [
@@ -1411,12 +1411,22 @@
           {
             "model": "gpt-6.2-sol",
             "speed": "standard",
-            "share": 98.719714
+            "share": 99.090943
           },
           {
             "model": "gpt-6.1-terra",
             "speed": "standard",
-            "share": 1.280286
+            "share": 0.909057
+          }
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "models": [
+          {
+            "model": "gpt-6.2-sol",
+            "speed": "standard",
+            "share": 100
           }
         ]
       }
@@ -1431,12 +1441,12 @@
     "totalTokens": 2443208579
   },
   "totals": {
-    "inputTokens": 898537457,
-    "outputTokens": 148458395,
+    "inputTokens": 900226127,
+    "outputTokens": 148737131,
     "cacheCreationTokens": 507448391,
-    "cacheReadTokens": 65062680056,
-    "totalTokens": 66621322508,
-    "totalCost": 28181.781789195025
+    "cacheReadTokens": 65159663769,
+    "totalTokens": 66720273627,
+    "totalCost": 28304.442585395023
   },
   "agents": [
     {
@@ -1470,12 +1480,12 @@
     },
     {
       "id": "codex",
-      "inputTokens": 717757550,
-      "outputTokens": 111429475,
+      "inputTokens": 719446220,
+      "outputTokens": 111708211,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 30226354912,
-      "totalTokens": 31055541937,
-      "totalCost": 16851.516809449993,
+      "cacheReadTokens": 30323338625,
+      "totalTokens": 31154493056,
+      "totalCost": 16974.17760564999,
       "models": [
         "gpt-5",
         "gpt-5.3-codex-spark",
@@ -7882,21 +7892,21 @@
     },
     {
       "date": "2026-12-31",
-      "inputTokens": 6960686,
-      "outputTokens": 1545442,
+      "inputTokens": 8649356,
+      "outputTokens": 1824178,
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 624716525,
-      "totalTokens": 633222653,
-      "totalCost": 717.1959986,
+      "cacheReadTokens": 721700238,
+      "totalTokens": 732173772,
+      "totalCost": 839.8567947999999,
       "agents": [
         {
           "id": "codex",
-          "inputTokens": 6960686,
-          "outputTokens": 1545442,
+          "inputTokens": 8649356,
+          "outputTokens": 1824178,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 624716525,
-          "totalTokens": 633222653,
-          "totalCost": 717.1959986,
+          "cacheReadTokens": 721700238,
+          "totalTokens": 732173772,
+          "totalCost": 839.8567947999999,
           "models": [
             "gpt-6.2-sol",
             "gpt-6.3-astra"
@@ -7906,23 +7916,27 @@
       "codexModels": [
         {
           "model": "gpt-6.3-astra",
-          "tokens": 607707444,
-          "estimatedCost": 711.3348128,
+          "tokens": 700144415,
+          "estimatedCost": 832.5854575999999,
           "speeds": [
             {
               "speed": "fast",
-              "tokens": 607707444
+              "tokens": 700144415
             }
           ]
         },
         {
           "model": "gpt-6.2-sol",
-          "tokens": 25515209,
-          "estimatedCost": 5.8611857999999994,
+          "tokens": 32029357,
+          "estimatedCost": 7.2713372,
           "speeds": [
             {
               "speed": "fast",
-              "tokens": 25515209
+              "tokens": 28706431
+            },
+            {
+              "speed": "standard",
+              "tokens": 3322926
             }
           ]
         }
